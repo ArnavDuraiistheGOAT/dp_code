@@ -17,10 +17,10 @@ popular_video_views = 37000000
 low_videos=8000000
 for x,row in df.iterrows():
     if row['views'] >= popular_video_views:
-        #mp.annotate(row['name'], (row['days_since_upload'], row['views']))
+        mp.annotate(row['name'], (row['days_since_upload'], row['views']))
 for x,row in df.iterrows():
     if row['views'] <= low_videos and row['days_since_upload']>1000:
-        #mp.annotate(row['name'], (row['days_since_upload'], row['views']))
+        mp.annotate(row['name'], (row['days_since_upload'], row['views']))
 low_list=[]
 for x,row in df.iterrows():
     if row['views'] <= low_videos and row['days_since_upload']<1000:
